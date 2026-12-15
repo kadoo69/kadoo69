@@ -1,8 +1,8 @@
 <a href="https://caelioncapital.in/"><img src="assets/banner.svg?v=81fb61b31c" width="100%" alt="Aarav Mahajan, co-founder of Caelion Capital. The market, from a different altitude."/></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg?v=7e12d3aead">
-  <img alt="Terminal card: Aarav Mahajan. Finance, technology, mathematics. Python, C++, TypeScript." src="assets/card-light.svg?v=7e12d3aead" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg?v=05205d3560">
+  <img alt="Terminal card: Aarav Mahajan. Finance, technology, mathematics. Python, C++, TypeScript." src="assets/card-light.svg?v=05205d3560" width="100%">
 </picture>
 
 **Writing**
